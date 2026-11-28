@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Prata&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #728263;
+    font-family: 'Prata', serif;
+    color: #222222;
+    padding: 20px;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 480px;
+    background: #ffffff;
+    padding: 55px 35px;
+    border-radius: 3px;
+}
+
+.formulario h1,
+.mensaje-final h1 {
+    text-align: center;
+    font-family: 'Pinyon Script', cursive;
+    font-weight: normal;
+    font-size: 48px;
+    letter-spacing: 0;
+    margin-bottom: 20px;
+    color: #222222;
+}
+
+.descripcion {
+    text-align: center;
+    font-family: 'Prata', serif;
+    font-size: 11px;
+    line-height: 1.8;
+    letter-spacing: 0;
+    color: #222222;
+    margin-bottom: 45px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+label {
+    font-family: 'Prata', serif;
+    font-size: 13px;
+    color: #222222;
+}
+
+select,
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dedbd5;
+    background: #fff;
+    color: #222222;
+    font-family: 'Prata', serif;
+    font-size: 12px;
+    outline: none;
+}
+
+select:focus,
+input:focus {
+    border-color: #728263;
+}
+
+#nombres-container {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.nombre-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nombre-invitado {
+    text-align: center;
+    font-family: 'Pinyon Script', cursive;
+    font-size: 30px;
+    color: #222222;
+    margin-top: -20px;
+    margin-bottom: 35px;
+}
+
+button {
+    width: 100%;
+    margin-top: 30px;
+    padding: 16px;
+    border: none;
+    background: #222222;
+    color: #ffffff;
+    font-family: 'Prata', serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover:not(:disabled) {
+    background: #555555;
+}
+
+button:disabled {
+    background: #bdbdbd;
+    color: #ffffff;
+    opacity: 1;
+    cursor: not-allowed;
+}
+
+.mensaje-final {
+    text-align: center;
+    line-height: 1.8;
+    font-family: 'Prata', serif;
+    color: #222222;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 480px) {
+    .contenedor {
+        padding: 40px 24px;
+    }
+
+    .formulario h1,
+    .mensaje-final h1 {
+        font-size: 42px;
+    }
+}

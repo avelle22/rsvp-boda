@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmación de asistencia</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="js" href="script.js">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <section class="formulario" id="formulario">
+
+            <h1>Consulta tu pase</h1>
+
+            <p class="descripcion">
+                AGRADECEMOS LLENE LOS CAMPOS SIGUIENTES
+                PARA CONFIRMAR SU ASISTENCIA A NUESTRA BODA.
+            </p>
+
+            <p id="nombre-invitado" class="nombre-invitado"></p>
+
+            <div class="campo">
+                <label for="asistencia">
+                    ¿Cuántas personas asistirán?
+                </label>
+
+                <select id="asistencia">
+                    <option value="">Selecciona una opción</option>
+                </select>
+            </div>
+
+            <div id="nombres-container"></div>
+
+            <button id="btn-confirmar" disabled>
+                CONFIRMAR
+            </button>
+
+        </section>
+
+        <section class="mensaje-final" id="mensaje-final" hidden>
+            <h1>¡Muchas gracias!</h1>
+            <p>Tu confirmación ha sido recibida.</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
